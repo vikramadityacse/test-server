@@ -2,16 +2,39 @@ import React from 'react';
 import ServiceHero from '../../components/ServiceHero';
 import RelatedServices from '../../components/RelatedServices';
 import ContactCTA from '../../components/ContactCTA';
-import { CheckCircle, Clock, BarChart, Shield, Headset, Wrench, Zap, Laptop } from 'lucide-react';
+import { CheckCircle, Clock, BarChart, Shield, Headset, Wrench, Zap, Laptop, ArrowRight } from 'lucide-react';
 
 const SapSupportPage: React.FC = () => {
   return (
     <div>
-      <ServiceHero 
-        title="SAP Support/AMS Services" 
-        subtitle="Ensure the continuous performance, availability, and evolution of your SAP systems with our comprehensive support and application management services."
-        breadcrumb="SAP Support/AMS Services"
-      />
+      {/* Hero Section */}
+      <div className="relative bg-gradient-to-r from-gray-900 via-gray-800 to-gray-900 py-24">
+        <div className="absolute inset-0 bg-black opacity-50"></div>
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
+          className="absolute top-0 left-0 w-full h-full object-cover"
+        >
+          <source src="/videos/services.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center">
+            <nav className="flex items-center justify-center space-x-2 text-sm text-gray-300 mb-8">
+              <span className="text-blue-400 ">Home</span>
+              <ArrowRight className="w-4 h-4" />
+              <span className="text-blue-400">Services</span>
+              <ArrowRight className="w-4 h-4" />
+              <span className="text-white">SAP Support/AMS Services</span>
+            </nav>
+            <h1 className="text-5xl md:text-6xl font-bold text-white mb-6">
+              SAP Support/AMS Services
+            </h1>
+          </div>
+        </div>
+      </div>
 
       {/* Overview Section */}
       <section className="py-16">

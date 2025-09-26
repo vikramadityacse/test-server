@@ -51,12 +51,27 @@ const ContactPage: React.FC = () => {
 
   return (
     <div>
-      <HeroSection 
-        title="CONTACT US" 
-        subtitle="Get in Touch with Our IT Experts"
-        buttonText="Our Locations"
-        buttonLink="#locations"
-      />
+      {/* Hero Section */}
+      <div className="relative bg-gradient-to-r from-gray-900 via-gray-800 to-gray-900 py-24">
+        <div className="absolute inset-0 bg-black opacity-50"></div>
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
+          className="absolute top-0 left-0 w-full h-full object-cover"
+        >
+          <source src="/videos/contact.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center">
+            <h1 className="text-5xl md:text-6xl font-bold text-white mb-6">
+              Contact
+            </h1>
+          </div>
+        </div>
+      </div>
 
       {/* Contact Form Section */}
       <section className="section bg-white">

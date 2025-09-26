@@ -13,7 +13,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({
   title,
   subtitle,
   buttonText = "Learn More",
-  buttonLink = "/about"
+  buttonLink = "/about",
 }) => {
   const [isVisible, setIsVisible] = useState(false);
 
@@ -23,54 +23,16 @@ const HeroSection: React.FC<HeroSectionProps> = ({
 
   return (
     <section className="hero">
-      <div className="absolute inset-0 bg-gradient-to-r from-blue-900/80 to-blue-800/70"></div>
-      
-      {/* Data visualization elements */}
-      <div className="absolute inset-0 overflow-hidden">
-        <div className="data-visualization">
-          {/* These are just visual elements for the background */}
-          <div className="data-point" style={{
-            position: 'absolute',
-            top: '20%',
-            left: '10%',
-            width: '150px',
-            height: '150px',
-            borderRadius: '50%',
-            border: '2px solid rgba(255, 255, 255, 0.1)',
-            animation: 'pulse 4s infinite'
-          }}></div>
-          <div className="data-point" style={{
-            position: 'absolute',
-            top: '60%',
-            right: '15%',
-            width: '100px',
-            height: '100px',
-            borderRadius: '50%',
-            border: '2px solid rgba(255, 255, 255, 0.1)',
-            animation: 'pulse 3s infinite'
-          }}></div>
-          <div className="data-line" style={{
-            position: 'absolute',
-            top: '30%',
-            left: '5%',
-            width: '200px',
-            height: '2px',
-            background: 'linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.2) 50%, rgba(255,255,255,0) 100%)',
-            transform: 'rotate(30deg)',
-            animation: 'fadeInOut 3s infinite'
-          }}></div>
-          <div className="data-line" style={{
-            position: 'absolute',
-            bottom: '25%',
-            right: '10%',
-            width: '150px',
-            height: '2px',
-            background: 'linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.2) 50%, rgba(255,255,255,0) 100%)',
-            transform: 'rotate(-20deg)',
-            animation: 'fadeInOut 4s infinite'
-          }}></div>
-        </div>
-      </div>
+      <video
+        autoPlay
+        loop
+        muted
+        playsInline
+        className="absolute top-0 left-0 w-full h-full object-cover"
+      >
+        <source src="/hero.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
       
       <div className="container mx-auto px-4 relative z-10">
         <div className="hero-content">

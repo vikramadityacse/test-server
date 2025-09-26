@@ -15,6 +15,8 @@ import CustomSapDevPage from './pages/solutions/CustomSapDevPage';
 import IntegrationServicesPage from './pages/solutions/IntegrationServicesPage';
 
 import './App.css';
+import ClientsPage from './pages/ClientsPage';
+import CareerPage from './pages/Career';
 
 function App() {
   return (
@@ -33,7 +35,9 @@ function App() {
             <Route path="/solutions/custom-sap-development" element={<CustomSapDevPage />} />
             <Route path="/solutions/integration-services" element={<IntegrationServicesPage />} />
             <Route path="/contact" element={<ContactPage />} />
+            <Route path="/clients" element={<ClientsPage />} />
             <Route path="/industry" element={<IndustryPage />} />
+            <Route path="/career" element={<CareerPage/>} />
           </Routes>
         </main>
         <Footer />

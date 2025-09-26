@@ -2,7 +2,8 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { 
   Server, Cloud, Database, Cpu, ShieldCheck,
-  Code, Headphones, CheckCircle, Plus, Zap, BarChart, Shield, Users} from 'lucide-react';
+  Code, Headphones, CheckCircle, Plus, Zap, BarChart, Shield, Users,
+  ArrowRight} from 'lucide-react';
 import HeroSection from '../components/HeroSection';
 
 const ServicesPage: React.FC = () => {
@@ -163,12 +164,33 @@ const ServicesPage: React.FC = () => {
 
   return (
     <div>
-      <HeroSection 
-        title="OUR SERVICES" 
-        subtitle="Comprehensive IT Solutions to Drive Your Business Forward"
-        buttonText="Get in Touch"
-        buttonLink="/contact"
-      />
+      {/* Hero Section */}
+      <div className="relative bg-gradient-to-r from-gray-900 via-gray-800 to-gray-900 py-24">
+        <div className="absolute inset-0 bg-black opacity-50"></div>
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
+          className="absolute top-0 left-0 w-full h-full object-cover"
+        >
+          <source src="/videos/services.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center">
+            <nav className="flex items-center justify-center space-x-2 text-sm text-gray-300 mb-8">
+              <span className="text-blue-400 hover:text-orange-300 cursor-pointer transition-colors">Home</span>
+              <ArrowRight className="w-4 h-4" />
+              <span className="text-white">Services</span>
+            </nav>
+            <h1 className="text-5xl md:text-6xl font-bold text-white mb-6">
+              Services
+            </h1>
+          </div>
+        </div>
+      </div>
+
 
       {/* Implementation Services Section */}
       <section className="section bg-gray-50">

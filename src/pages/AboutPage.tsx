@@ -1,16 +1,32 @@
 import React from 'react';
-import { CheckCircle, Users, Award, TrendingUp, Clock } from 'lucide-react';
-import HeroSection from '../components/HeroSection';
+import { CheckCircle, Users, Award, TrendingUp, Clock, ArrowRight } from 'lucide-react';
+import ContactCTA from '../components/ContactCTA';
 
 const AboutPage: React.FC = () => {
   return (
     <div>
-      <HeroSection 
-        title="ABOUT US" 
-        subtitle="Leading SAP Implementation and Solutions Provider"
-        buttonText="Our Services"
-        buttonLink="/services"
-      />
+      {/* Hero Section */}
+      <div className="relative bg-gradient-to-r from-gray-900 via-gray-800 to-gray-900 py-24">
+        <div className="absolute inset-0 bg-black opacity-50"></div>
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
+          className="absolute top-0 left-0 w-full h-full object-cover"
+        >
+          <source src="/videos/04.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center">
+            
+            <h1 className="text-5xl md:text-6xl font-bold text-white mb-6">
+             About Us
+            </h1>
+          </div>
+        </div>
+      </div>
 
       {/* Mission & Vision */}
       <section className="section bg-white">
@@ -247,19 +263,7 @@ const AboutPage: React.FC = () => {
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="section bg-blue-800 text-white">
-        <div className="container mx-auto px-4 text-center">
-          <h2 className="text-3xl font-bold mb-6">Ready to Start Your Digital Transformation?</h2>
-          <p className="max-w-2xl mx-auto mb-8 text-blue-100">
-            Connect with our team to discuss how FUSION IT GLOBAL SOLUTIONS can help 
-            implement the right technology solutions for your business.
-          </p>
-          <a href="/contact" className="btn bg-transparent border-2 border-white hover:bg-blue-700">
-            Contact Us Today
-          </a>
-        </div>
-      </section>
+      <ContactCTA />
     </div>
   );
 };

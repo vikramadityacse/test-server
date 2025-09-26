@@ -2,16 +2,44 @@ import React from 'react';
 import ServiceHero from '../../components/ServiceHero';
 import RelatedServices from '../../components/RelatedServices';
 import ContactCTA from '../../components/ContactCTA';
-import { CheckCircle, Server, Database, BarChart2, Clock, Users, Shield } from 'lucide-react';
+import { CheckCircle, Server, Database, BarChart2, Clock, Users, Shield, ArrowRight } from 'lucide-react';
 
 const SapS4HanaPage: React.FC = () => {
   return (
     <div>
-      <ServiceHero 
+      {/* <ServiceHero 
         title="SAP S/4 HANA Implementation" 
         subtitle="Transform your business with next-generation ERP solutions that enable real-time analytics, simplified processes, and intelligent automation."
         breadcrumb="SAP S/4 HANA Implementation"
-      />
+      /> */}
+      {/* Hero Section */}
+      <div className="relative bg-gradient-to-r from-gray-900 via-gray-800 to-gray-900 py-24">
+        <div className="absolute inset-0 bg-black opacity-50"></div>
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
+          className="absolute top-0 left-0 w-full h-full object-cover"
+        >
+          <source src="/videos/services.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center">
+            <nav className="flex items-center justify-center space-x-2 text-sm text-gray-300 mb-8">
+              <span className="text-blue-400 ">Home</span>
+              <ArrowRight className="w-4 h-4" />
+              <span className="text-blue-400 ">Services</span>
+              <ArrowRight className="w-4 h-4" />
+              <span className="text-white">SAP S/4HANA Implementation</span>
+            </nav>
+            <h1 className="text-5xl md:text-6xl font-bold text-white mb-6">
+              SAP S/4HANA Implementation
+            </h1>
+          </div>
+        </div>
+      </div>
 
       {/* Overview Section */}
       <section className="py-16">

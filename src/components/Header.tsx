@@ -113,8 +113,14 @@ const Header: React.FC = () => {
                 </div>
               </div>
             </div>
+            <Link to="/clients" className="text-gray-700 hover:text-blue-600 font-medium">
+              Clients
+            </Link>
             <Link to="/industry" className="text-gray-700 hover:text-blue-600 font-medium">
-              Industry
+              Industries
+            </Link>
+            <Link to="/career" className="text-gray-700 hover:text-blue-600 font-medium">
+              Career
             </Link>
             <Link to="/contact" className="text-gray-700 hover:text-blue-600 font-medium">
               Contact
@@ -197,8 +203,14 @@ const Header: React.FC = () => {
                 </div>
               )}
             </div>
-            <Link to="/industry" className="block px-3 py-2 text-base font-medium text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded-md">
-              Industry
+            <Link to="/clients" className="block px-3 py-2 text-base font-medium text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded-md">
+              Clients
+            </Link>
+            <Link to="/industries" className="block px-3 py-2 text-base font-medium text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded-md">
+              Industries
+            </Link>
+            <Link to="/career" className="block px-3 py-2 text-base font-medium text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded-md">
+              Career
             </Link>
             <Link to="/contact" className="block px-3 py-2 text-base font-medium text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded-md">
               Contact

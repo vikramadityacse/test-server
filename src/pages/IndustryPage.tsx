@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Plus, CheckCircle } from 'lucide-react';
+import { Plus, CheckCircle, ArrowRight } from 'lucide-react';
 import HeroSection from '../components/HeroSection';
 
 interface Industry {
@@ -131,12 +131,30 @@ const IndustryPage: React.FC = () => {
 
   return (
     <div>
-      <HeroSection 
-        title="INDUSTRY EXPERTISE" 
-        subtitle="Specialized IT Solutions Across Multiple Industries"
-        buttonText="Contact Us"
-        buttonLink="/contact"
-      />
+       {/* Hero Section */}
+      <div className="relative bg-gradient-to-r from-gray-900 via-gray-800 to-gray-900 py-24">
+        <div className="absolute inset-0 bg-black opacity-50"></div>
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
+          className="absolute top-0 left-0 w-full h-full object-cover"
+        >
+          <source src="/videos/industries.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center">
+            <nav className="flex items-center justify-center space-x-2 text-sm text-gray-300 mb-8">
+              <span className="text-white">Industries</span>
+            </nav>
+            <h1 className="text-5xl md:text-6xl font-bold text-white mb-6">
+              Industries
+            </h1>
+          </div>
+        </div>
+      </div>
 
       {/* Industries Overview */}
       <section className="section bg-white">
@@ -197,15 +215,15 @@ const IndustryPage: React.FC = () => {
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto">
             <div className="text-center">
-              <div className="text-4xl font-bold text-blue-600 mb-2">20+</div>
+              <div className="text-4xl font-bold text-blue-600 mb-2">10+</div>
               <div className="text-gray-600">Industries Served</div>
             </div>
             <div className="text-center">
-              <div className="text-4xl font-bold text-blue-600 mb-2">30+</div>
+              <div className="text-4xl font-bold text-blue-600 mb-2">50+</div>
               <div className="text-gray-600">Projects Completed</div>
             </div>
             <div className="text-center">
-              <div className="text-4xl font-bold text-blue-600 mb-2">95%</div>
+              <div className="text-4xl font-bold text-blue-600 mb-2">97%</div>
               <div className="text-gray-600">Client Satisfaction</div>
             </div>
           </div>
